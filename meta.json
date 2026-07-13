@@ -1,0 +1,19 @@
+{
+  "num": 15,
+  "title": "Driver Drowsiness Alert System",
+  "concept": "Eye openness analysis",
+  "summary": "Alert when eyes look closed too long using eye-region darkness clues.",
+  "kind": "vision_class",
+  "labels": [
+    "awake",
+    "drowsy"
+  ],
+  "demo_map": {
+    "awake": "AWAKE - safe",
+    "drowsy": "DROWSY - ALARM"
+  },
+  "range": [
+    1,
+    9
+  ]
+}
